@@ -2,7 +2,7 @@
 
 This pack is designed to match the video promise: an always-on Hermes Agent manages an Obsidian vault so the viewer can dump notes, links, PDFs, and ideas without manually organizing them.
 
-## Bundle 1: Always-On Setup
+## Bundle 1: Complete Base Setup
 
 Path: `01-always-on-setup`
 
@@ -10,10 +10,11 @@ What it gives away:
 
 - `hermes-obsidian-setup` agent skill: guides a user or agent through the full VPS, Hermes, Obsidian Sync, obsidian-headless, systemd, and vault-path setup.
 - `copy-paste-setup-plan.md`: viewer-facing install path with the important gotchas pulled forward.
+- `codex-goal-syncthing-vault-sync.md`: video-ready Codex `/goal` prompt for adding Syncthing as an optional vault sync path.
 - `scripts/check_vps_prereqs.sh`: reads the VPS and reports what is missing before setup.
 - `scripts/install_obsidian_sync_service.sh`: creates the tested systemd service for continuous sync.
 
-Best CTA wording: "Download the Always-On Setup bundle if you want the exact VPS setup from the video."
+Best CTA wording: "Download the Complete Base Setup bundle if you want the exact VPS setup from the video."
 
 ## Bundle 2: Self-Organizing Vault
 
@@ -27,7 +28,7 @@ What it gives away:
 
 Best CTA wording: "Download the Self-Organizing Vault bundle if you want the agent to keep your notes clean after setup."
 
-## Bundle 3: Capture & Proof
+## Bundle 3: Phone-to-Vault Workflow
 
 Path: `03-capture-and-proof`
 
@@ -37,7 +38,7 @@ What it gives away:
 - `obsidian-sync-doctor` agent skill: diagnoses why notes are not appearing and verifies the end-to-end loop.
 - Prompt cards, sample messy inputs, and a shell script that can create a real sync test note.
 
-Best CTA wording: "Download the Capture & Proof bundle if you want the phone-to-vault workflow and a way to test it."
+Best CTA wording: "Download the Phone-to-Vault Workflow bundle if you want the phone workflow and a way to test it."
 
 ## Recommended Handout Structure
 
