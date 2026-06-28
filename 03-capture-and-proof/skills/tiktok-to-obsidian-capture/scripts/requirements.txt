@@ -1,0 +1,11 @@
+# Core: download TikTok audio + metadata
+yt-dlp>=2024.1.0
+
+# Local transcription (default backend). Free and private; runs on CPU or GPU.
+faster-whisper>=1.0.0
+
+# Optional: only needed if you run with --transcriber openai
+openai>=1.0.0
+
+# System dependency (NOT pip-installable): ffmpeg must be on PATH for audio
+# extraction. Install via your package manager, e.g. `apt install ffmpeg`.

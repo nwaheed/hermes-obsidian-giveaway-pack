@@ -35,6 +35,7 @@ Path: `03-capture-and-proof`
 What it gives away:
 
 - `telegram-to-obsidian-capture` agent skill: converts messy Telegram dumps, URLs, PDFs, and pasted conversations into Obsidian-ready notes.
+- `tiktok-to-obsidian-capture` agent skill: captures a TikTok link, transcribes the audio with Whisper, and writes a crosslinked Obsidian source note via a ready-to-run Python tool.
 - `obsidian-sync-doctor` agent skill: diagnoses why notes are not appearing and verifies the end-to-end loop.
 - Prompt cards, sample messy inputs, and a shell script that can create a real sync test note.
 

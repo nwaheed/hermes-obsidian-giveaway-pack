@@ -5,6 +5,7 @@ This bundle gives viewers the phone-to-vault workflow and a way to prove it is w
 ## Included
 
 - `skills/telegram-to-obsidian-capture`: an agent skill for turning messy Telegram input into Obsidian notes.
+- `skills/tiktok-to-obsidian-capture`: an agent skill plus a working Python tool (`tiktok_to_notes.py`) that captures a TikTok link, transcribes it with Whisper, and writes a crosslinked Obsidian source note.
 - `skills/obsidian-sync-doctor`: an agent skill for diagnosing the Hermes-to-Obsidian loop.
 - `demo-prompts/telegram-capture-prompts.md`: prompts viewers can send from their phone.
 - `sample-inputs/messy-captures.md`: test captures for demos and setup verification.

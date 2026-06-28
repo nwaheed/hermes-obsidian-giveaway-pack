@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok to Obsidian Capture"
+  short_description: "Transcribe a TikTok link into a linked vault note"
+  default_prompt: "Use $tiktok-to-obsidian-capture to transcribe this TikTok link and save it as a crosslinked Obsidian source note."
